@@ -1,0 +1,19 @@
+{
+  "name": "ai-engineering-course",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@openrouter/sdk": "^1.5.250",
+    "dotenv": "^18.0.10",
+    "openai": "^7.79.0"
+  }
+}
